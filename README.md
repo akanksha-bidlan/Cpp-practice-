@@ -24,4 +24,16 @@ I am not an expert and I'm not building complex software projects—just a curio
 ---
 
 *“Studying consistently, exploring, and seeing where it leads.”* ✨
+---
+
+## 📚 Learning, Research & Doubts
+
+While studying through the PDF textbook, I will also:
+
+- **Technical Definitions:** Research definitions and explanations using Google and other learning resources to understand concepts and become familiar with technical terminology.
+- **Doubts & Questions:** Note down questions that arise while reading the textbook.
+- **Finding Solutions:** Research explanations and solutions to those doubts for better understanding.
+- **Keeping References:** Include useful source links wherever possible for future reference.
+
+This space will document not only what I practise, but also what I explore and learn along the way.
 
